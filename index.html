@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>신동훈 ♥ 이인경 결혼식에 초대합니다</title>
+
+  <!-- 카카오톡 / SNS 공유용 오픈그래프 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="신동훈 ♥ 이인경 결혼식에 초대합니다" />
+  <meta property="og:description" content="2027년 8월 21일 토요일 오후 3시 · 밀리토피아호텔 바이마린" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-ivory: #FAF8F4;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3EFE7;
+      --gold: #B69564;
+      --gold-light: #D8C3A0;
+      --gold-dark: #8E6E42;
+      --sage: #7E8E7B;
+      --sage-light: #E8EDE6;
+      --text-main: #2E2B27;
+      --text-sub: #6B655D;
+      --text-muted: #999186;
+      --border: #E8E1D5;
+      --danger: #C25E5E;
+      --shadow: 0 8px 28px rgba(74, 62, 46, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #EFECE5;
+      color: var(--text-main);
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    .serif {
+      font-family: 'Gowun Batang', serif;
+    }
+
+    .en-serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      background: var(--bg-ivory);
+      min-height: 100vh;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Section Base */
+    section {
+      padding: 56px 24px;
+      position: relative;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 24px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-eyebrow {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: 'Gowun Batang', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero / Cover */
+    .hero {
+      padding: 44px 24px 56px;
+      text-align: center;
+      background: linear-gradient(180deg, #FBF9F5 0%, #F5F0E6 100%);
+      position: relative;
+    }
+
+    .hero-frame {
+      border: 1px solid var(--gold-light);
+      border-radius: 200px 200px 16px 16px;
+      padding: 44px 20px 38px;
+      background: rgba(255, 255, 255, 0.72);
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-frame::after {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(182, 149, 100, 0.28);
+      border-radius: 194px 194px 12px 12px;
+      pointer-events: none;
+    }
+
+    .hero-date-top {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px;
+      letter-spacing: 0.28em;
+      color: var(--gold-dark);
+      margin-bottom: 18px;
+    }
+
+    .hero-botanical {
+      width: 148px;
+      height: 108px;
+      margin: 0 auto 18px;
+      display: block;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 16px;
+      color: var(--sage);
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .hero-names {
+      font-family: 'Gowun Batang', serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-main);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .hero-names .heart {
+      color: var(--gold);
+      font-size: 16px;
+      letter-spacing: 0;
+    }
+
+    .hero-info {
+      font-family: 'Gowun Batang', serif;
+      font-size: 15px;
+      color: var(--text-sub);
+      line-height: 1.9;
+    }
+
+    .hero-info strong {
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* Greeting & Family */
+    .greeting-text {
+      font-family: 'Gowun Batang', serif;
+      text-align: center;
+      font-size: 15px;
+      line-height: 2.15;
+      color: var(--text-sub);
+      margin-bottom: 36px;
+      word-break: keep-all;
+    }
+
+    .family-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .family-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: 'Gowun Batang', serif;
+      font-size: 15.5px;
+      color: var(--text-main);
+      padding: 7px 0;
+      flex-wrap: wrap;
+    }
+
+    .family-row + .family-row {
+      border-top: 1px dashed var(--border);
+      margin-top: 6px;
+      padding-top: 13px;
+    }
+
+    .family-parents {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .family-rel {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0 3px;
+    }
+
+    .family-child {
+      font-weight: 700;
+      font-size: 16.5px;
+      color: var(--gold-dark);
+      letter-spacing: 0.06em;
+    }
+
+    .late-mark {
+      font-size: 13px;
+      color: var(--text-sub);
+      margin-right: 1px;
+    }
+
+    /* Calendar & D-Day */
+    .calendar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 20px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .cal-month-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .cal-date-sub {
+      font-family: 'Gowun Batang', serif;
+      font-size: 14px;
+      color: var(--text-sub);
+      margin-bottom: 22px;
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px 2px;
+      margin-bottom: 24px;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cal-dow {
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .cal-dow.sun, .cal-day.sun {
+      color: #C27B7B;
+    }
+
+    .cal-dow.sat, .cal-day.sat {
+      color: #7088A3;
+    }
+
+    .cal-day {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: var(--text-main);
+      position: relative;
+    }
+
+    .cal-day.wedding-day {
+      background: var(--gold);
+      color: #FFFFFF !important;
+      font-weight: 700;
+      border-radius: 50%;
+      width: 36px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(182, 149, 100, 0.38);
+    }
+
+    .dday-wrap {
+      margin-top: 8px;
+    }
+
+    .dday-boxes {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .dday-box {
+      background: var(--bg-soft);
+      border-radius: 12px;
+      padding: 12px 6px;
+    }
+
+    .dday-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1.2;
+    }
+
+    .dday-label {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .dday-caption {
+      font-family: 'Gowun Batang', serif;
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    .dday-caption strong {
+      color: var(--gold-dark);
+    }
+
+    /* Location & Map */
+    .venue-info {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .venue-name {
+      font-family: 'Gowun Batang', serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .venue-addr {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+
+    .copy-addr-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 5px 13px;
+      font-size: 12px;
+      color: var(--text-sub);
+      cursor: pointer;
+    }
+
+    .map-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .map-zoom-badge {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(46, 43, 39, 0.78);
+      color: #FFFFFF;
+      font-size: 11.5px;
+      padding: 5px 11px;
+      border-radius: 20px;
+      backdrop-filter: blur(4px);
+    }
+
+    .map-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .map-link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 12.5px;
+      font-weight: 500;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot-naver { background: #03C75A; }
+    .dot-kakao { background: #FEE500; border: 1px solid #E5CC00; }
+    .dot-google { background: #4285F4; }
+
+    /* Transport Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--bg-soft);
+      border-radius: 12px;
+      padding: 4px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 9px 4px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-sub);
+      border-radius: 9px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-card);
+      color: var(--gold-dark);
+      font-weight: 600;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+      line-height: 1.8;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .tab-panel strong {
+      color: var(--text-main);
+    }
+
+    /* Account Section */
+    .account-intro {
+      text-align: center;
+      font-family: 'Gowun Batang', serif;
+      font-size: 14px;
+      color: var(--text-sub);
+      margin-bottom: 24px;
+      word-break: keep-all;
+    }
+
+    .account-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .account-header {
+      width: 100%;
+      background: var(--bg-card);
+      border: none;
+      padding: 17px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Gowun Batang', serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .account-header .chevron {
+      font-size: 12px;
+      color: var(--gold);
+      transition: transform 0.25s;
+    }
+
+    .account-card.open .account-header .chevron {
+      transform: rotate(180deg);
+    }
+
+    .account-body {
+      display: none;
+      padding: 16px 20px 18px;
+      border-top: 1px solid var(--border);
+      background: #FCFBF9;
+    }
+
+    .account-card.open .account-body {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .account-bank {
+      font-size: 12.5px;
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    .account-number {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.03em;
+      margin: 2px 0;
+    }
+
+    .account-holder {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .copy-btn {
+      background: var(--gold);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .copy-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* RSVP Section */
+    .rsvp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .rsvp-desc {
+      text-align: center;
+      font-family: 'Gowun Batang', serif;
+      font-size: 14px;
+      color: var(--text-sub);
+      margin-bottom: 22px;
+      word-break: keep-all;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .required {
+      color: var(--gold-dark);
+      margin-left: 2px;
+    }
+
+    .seg-group {
+      display: grid;
+      gap: 8px;
+    }
+
+    .seg-2 { grid-template-columns: 1fr 1fr; }
+    .seg-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+    .seg-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-ivory);
+      color: var(--text-sub);
+      padding: 11px 8px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.18s;
+    }
+
+    .seg-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .input-control,
+    .textarea-control,
+    .select-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FCFBF9;
+      font-size: 14px;
+      color: var(--text-main);
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .input-control:focus,
+    .textarea-control:focus,
+    .select-control:focus {
+      border-color: var(--gold);
+      background: #FFFFFF;
+    }
+
+    .select-control:disabled {
+      opacity: 0.55;
+      background: #F0ECE4;
+    }
+
+    .textarea-control {
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #B99764, #9E7C4C);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      box-shadow: 0 6px 16px rgba(158, 124, 76, 0.28);
+      transition: opacity 0.2s, transform 0.15s;
+      margin-top: 6px;
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .submit-btn:active:not(:disabled) {
+      transform: scale(0.99);
+    }
+
+    .rsvp-status-msg {
+      display: none;
+      margin-top: 16px;
+      padding: 15px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      text-align: center;
+      line-height: 1.65;
+    }
+
+    .rsvp-status-msg.success {
+      display: block;
+      background: var(--sage-light);
+      color: #3B4F39;
+      border: 1px solid #C8D6C4;
+    }
+
+    .rsvp-status-msg.error {
+      display: block;
+      background: #FDF1F1;
+      color: #963E3E;
+      border: 1px solid #EBCACA;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 36px 24px 48px;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-names {
+      font-family: 'Gowun Batang', serif;
+      font-size: 15px;
+      color: var(--text-main);
+      letter-spacing: 0.12em;
+      margin-bottom: 6px;
+    }
+
+    .footer-copy {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      margin-bottom: 18px;
+    }
+
+    .admin-trigger-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 11.5px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(25, 22, 18, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 16px;
+      backdrop-filter: blur(3px);
+    }
+
+    .modal-backdrop.show {
+      display: flex;
+    }
+
+    .modal-content {
+      background: var(--bg-ivory);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 460px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px 20px;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-title {
+      font-family: 'Gowun Batang', serif;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: var(--bg-soft);
+      border: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 16px;
+      color: var(--text-sub);
+      cursor: pointer;
+    }
+
+    /* Admin Dashboard */
+    .admin-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-dark);
+    }
+
+    .stat-lbl {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .admin-note {
+      background: #FFF9EE;
+      border: 1px solid #EAD8B5;
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-size: 12px;
+      color: #7A5E32;
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .admin-actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .admin-btn {
+      flex: 1;
+      padding: 9px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-main);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .admin-btn.primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #FFFFFF;
+    }
+
+    .rsvp-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    .rsvp-item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .badge-side { background: var(--bg-soft); color: var(--text-sub); }
+    .badge-yes { background: #E4EFE2; color: #365C33; }
+    .badge-maybe { background: #FBF1DC; color: #8A6522; }
+    .badge-no { background: #F8E5E5; color: #963E3E; }
+
+    .del-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(46, 43, 39, 0.92);
+      color: #FFFFFF;
+      padding: 11px 20px;
+      border-radius: 28px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s;
+      z-index: 2000;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 1. 표지 -->
+    <header class="hero">
+      <div class="hero-frame">
+        <div class="hero-date-top">2027 . 08 . 21</div>
+
+        <!-- 세이지 & 골드 보태니컬 일러스트 -->
+        <svg class="hero-botanical" viewBox="0 0 200 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M100 118 C100 84, 100 50, 100 18" stroke="#8FA18C" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M100 96 C78 86, 62 72, 50 56" stroke="#8FA18C" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M100 88 C122 78, 138 64, 150 48" stroke="#8FA18C" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M100 66 C82 54, 72 40, 66 24" stroke="#B69564" stroke-width="1.1" stroke-linecap="round"/>
+          <path d="M100 60 C118 48, 128 34, 134 20" stroke="#B69564" stroke-width="1.1" stroke-linecap="round"/>
+          <!-- 잎사귀 -->
+          <path d="M68 74 C56 68, 52 54, 62 46 C72 52, 74 64, 68 74Z" fill="#E8EDE6" stroke="#7E8E7B" stroke-width="1.1"/>
+          <path d="M132 66 C144 60, 148 46, 138 38 C128 44, 126 56, 132 66Z" fill="#E8EDE6" stroke="#7E8E7B" stroke-width="1.1"/>
+          <path d="M84 52 C74 44, 72 32, 82 26 C90 34, 90 44, 84 52Z" fill="#F5EFE3" stroke="#B69564" stroke-width="1.1"/>
+          <path d="M116 48 C126 40, 128 28, 118 22 C110 30, 110 40, 116 48Z" fill="#F5EFE3" stroke="#B69564" stroke-width="1.1"/>
+          <circle cx="100" cy="18" r="4.5" fill="#F5EFE3" stroke="#B69564" stroke-width="1.2"/>
+          <circle cx="50" cy="56" r="3" fill="#B69564"/>
+          <circle cx="150" cy="48" r="3" fill="#B69564"/>
+          <circle cx="66" cy="24" r="2.5" fill="#8FA18C"/>
+          <circle cx="134" cy="20" r="2.5" fill="#8FA18C"/>
+        </svg>
+
+        <div class="hero-subtitle">We are getting married</div>
+        <h1 class="hero-names">
+          <span>신동훈</span>
+          <span class="heart">♥</span>
+          <span>이인경</span>
+        </h1>
+        <div class="hero-info">
+          <strong>2027년 8월 21일 토요일 오후 3시</strong><br />
+          밀리토피아호텔 바이마린
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 초대글 & 혼주 소개 -->
+    <section id="greeting">
+      <div class="section-header">
+        <span class="section-eyebrow">Invitation</span>
+        <h2 class="section-title">소중한 분들을 초대합니다</h2>
+      </div>
+
+      <p class="greeting-text">
+        서로의 계절이 되어주며<br />
+        함께 걸어온 날들을 모아,<br />
+        이제 부부라는 이름으로<br />
+        새로운 첫걸음을 내딛으려 합니다.<br /><br />
+        귀한 걸음으로 자리해 주시어<br />
+        저희 두 사람의 앞날을<br />
+        따뜻한 마음으로 축복해 주시면<br />
+        더없는 기쁨으로 간직하겠습니다.
+      </p>
+
+      <div class="family-box">
+        <div class="family-row">
+          <span class="family-parents">신광철 · 조정남</span>
+          <span class="family-rel">의 아들</span>
+          <span class="family-child">신동훈</span>
+        </div>
+        <div class="family-row">
+          <span class="family-parents"><span class="late-mark">故</span>이승재 · 이용수</span>
+          <span class="family-rel">의 딸</span>
+          <span class="family-child">이인경</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider">✦</div>
+
+    <!-- 3. 예식 달력 & 실시간 D-Day -->
+    <section id="calendar">
+      <div class="section-header">
+        <span class="section-eyebrow">Wedding Day</span>
+        <h2 class="section-title">예식 일정</h2>
+      </div>
+
+      <div class="calendar-card">
+        <div class="cal-month-title">2027. 08</div>
+        <div class="cal-date-sub">8월 21일 토요일 오후 3시</div>
+
+        <!-- 2027년 8월: 1일은 일요일 -->
+        <div class="cal-grid">
+          <div class="cal-dow sun">일</div>
+          <div class="cal-dow">월</div>
+          <div class="cal-dow">화</div>
+          <div class="cal-dow">수</div>
+          <div class="cal-dow">목</div>
+          <div class="cal-dow">금</div>
+          <div class="cal-dow sat">토</div>
+
+          <div class="cal-day sun">1</div>
+          <div class="cal-day">2</div>
+          <div class="cal-day">3</div>
+          <div class="cal-day">4</div>
+          <div class="cal-day">5</div>
+          <div class="cal-day">6</div>
+          <div class="cal-day sat">7</div>
+
+          <div class="cal-day sun">8</div>
+          <div class="cal-day">9</div>
+          <div class="cal-day">10</div>
+          <div class="cal-day">11</div>
+          <div class="cal-day">12</div>
+          <div class="cal-day">13</div>
+          <div class="cal-day sat">14</div>
+
+          <div class="cal-day sun">15</div>
+          <div class="cal-day">16</div>
+          <div class="cal-day">17</div>
+          <div class="cal-day">18</div>
+          <div class="cal-day">19</div>
+          <div class="cal-day">20</div>
+          <div class="cal-day sat wedding-day">21</div>
+
+          <div class="cal-day sun">22</div>
+          <div class="cal-day">23</div>
+          <div class="cal-day">24</div>
+          <div class="cal-day">25</div>
+          <div class="cal-day">26</div>
+          <div class="cal-day">27</div>
+          <div class="cal-day sat">28</div>
+
+          <div class="cal-day sun">29</div>
+          <div class="cal-day">30</div>
+          <div class="cal-day">31</div>
+          <div class="cal-day"></div>
+          <div class="cal-day"></div>
+          <div class="cal-day"></div>
+          <div class="cal-day"></div>
+        </div>
+
+        <div class="dday-wrap">
+          <div class="dday-boxes">
+            <div class="dday-box">
+              <div class="dday-num" id="dd-days">0</div>
+              <div class="dday-label">DAYS</div>
+            </div>
+            <div class="dday-box">
+              <div class="dday-num" id="dd-hours">00</div>
+              <div class="dday-label">HOURS</div>
+            </div>
+            <div class="dday-box">
+              <div class="dday-num" id="dd-mins">00</div>
+              <div class="dday-label">MIN</div>
+            </div>
+            <div class="dday-box">
+              <div class="dday-num" id="dd-secs">00</div>
+              <div class="dday-label">SEC</div>
+            </div>
+          </div>
+          <div class="dday-caption" id="dday-caption">
+            신동훈 ♥ 이인경의 결혼식이 <strong id="dd-text">-</strong> 남았습니다.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider">✦</div>
+
+    <!-- 4. 오시는 길 & 맞춤 약도 -->
+    <section id="location">
+      <div class="section-header">
+        <span class="section-eyebrow">Location</span>
+        <h2 class="section-title">오시는 길</h2>
+      </div>
+
+      <div class="venue-info">
+        <div class="venue-name">밀리토피아호텔 바이마린</div>
+        <div class="venue-addr">경기도 성남시 수정구 위례대로 83</div>
+        <button type="button" class="copy-addr-btn" onclick="copyText('경기도 성남시 수정구 위례대로 83', '예식장 주소가 복사되었습니다.')">
+          주소 복사하기
+        </button>
+      </div>
+
+      <div class="map-card" onclick="openMapModal()" role="button" aria-label="약도 크게 보기">
+        <svg id="venue-map-svg" class="map-svg" viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+          <!-- 배경 -->
+          <rect width="440" height="300" fill="#F7F4EE"/>
+          <!-- 녹지/공원 -->
+          <path d="M0 0 H125 V85 C95 100, 45 95, 0 80 Z" fill="#E6EDE3"/>
+          <path d="M320 215 H440 V300 H305 C305 265, 310 235, 320 215 Z" fill="#E6EDE3"/>
+          <text x="58" y="45" font-size="10" fill="#738770" text-anchor="middle" font-family="Noto Sans KR">창곡천 · 위례근린공원</text>
+
+          <!-- 보조 도로 -->
+          <path d="M0 225 L440 225" stroke="#FFFFFF" stroke-width="11"/>
+          <path d="M0 225 L440 225" stroke="#E5DED2" stroke-width="1" stroke-dasharray="4 4"/>
+          <path d="M325 0 L325 300" stroke="#FFFFFF" stroke-width="12"/>
+          <text x="325" y="138" font-size="9.5" fill="#8C8377" text-anchor="middle" transform="rotate(-90 325 138)" font-family="Noto Sans KR">위례서일로</text>
+
+          <!-- 메인 도로: 위례대로 -->
+          <path d="M0 150 L440 150" stroke="#FFFFFF" stroke-width="22"/>
+          <path d="M0 150 L440 150" stroke="#DFD4C2" stroke-width="1.2" stroke-dasharray="8 6"/>
+          <rect x="172" y="141" width="66" height="18" rx="9" fill="#EFE8DB" stroke="#D5C5AA" stroke-width="0.8"/>
+          <text x="205" y="153.5" font-size="10" font-weight="600" fill="#6F5B3E" text-anchor="middle" font-family="Noto Sans KR">위례대로</text>
+
+          <!-- 세로 메인 도로: 헌릉로 / 복정 방향 -->
+          <path d="M108 0 L108 300" stroke="#FFFFFF" stroke-width="18"/>
+          <path d="M108 0 L108 300" stroke="#DFD4C2" stroke-width="1" stroke-dasharray="6 6"/>
+          <text x="108" y="275" font-size="9.5" fill="#8C8377" text-anchor="middle" font-family="Noto Sans KR">성남·모란 방면</text>
+          <text x="108" y="22" font-size="9.5" fill="#8C8377" text-anchor="middle" font-family="Noto Sans KR">복정역·송파 방면</text>
+
+          <!-- 8호선 지하철 라인 -->
+          <path d="M62 0 L62 300" stroke="#E43C7B" stroke-width="4" stroke-linecap="round"/>
+          <!-- 남위례역 -->
+          <circle cx="62" cy="150" r="10" fill="#FFFFFF" stroke="#E43C7B" stroke-width="3.5"/>
+          <rect x="14" y="168" width="96" height="44" rx="8" fill="#FFFFFF" stroke="#E43C7B" stroke-width="1.2"/>
+          <text x="62" y="185" font-size="11" font-weight="700" fill="#C42561" text-anchor="middle" font-family="Noto Sans KR">8호선 남위례역</text>
+          <text x="62" y="201" font-size="9" fill="#6B655D" text-anchor="middle" font-family="Noto Sans KR">3·4번 도보 / 5번 셔틀</text>
+
+          <!-- 도보/셔틀 이동 점선 -->
+          <path d="M78 150 L248 150 L248 118" fill="none" stroke="#B69564" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <polygon points="248,112 243,121 253,121" fill="#B69564"/>
+
+          <!-- 밀리토피아호텔 바이마린 건물 -->
+          <rect x="206" y="44" width="102" height="62" rx="10" fill="#FFFFFF" stroke="#B69564" stroke-width="2"/>
+          <rect x="212" y="50" width="90" height="50" rx="6" fill="#FAF5EB"/>
+          <!-- 위치 핀 -->
+          <circle cx="257" cy="40" r="12" fill="#B69564"/>
+          <text x="257" y="44" font-size="11" fill="#FFFFFF" text-anchor="middle">♥</text>
+          <text x="257" y="72" font-size="11.5" font-weight="700" fill="#2E2B27" text-anchor="middle" font-family="Noto Sans KR">밀리토피아호텔</text>
+          <text x="257" y="88" font-size="10" font-weight="600" fill="#8E6E42" text-anchor="middle" font-family="Noto Sans KR">바이마린</text>
+
+          <!-- 주변 안내 표기 -->
+          <rect x="342" y="138" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#DDD4C6" stroke-width="1"/>
+          <text x="384" y="153.5" font-size="9.5" fill="#6B655D" text-anchor="middle" font-family="Noto Sans KR">위례신도시 방면 →</text>
+
+          <rect x="194" y="212" width="98" height="24" rx="6" fill="#FFFFFF" stroke="#DDD4C6" stroke-width="1"/>
+          <text x="243" y="227.5" font-size="9.5" fill="#6B655D" text-anchor="middle" font-family="Noto Sans KR">밀리토피아 정류장</text>
+
+          <!-- 나침반 -->
+          <circle cx="406" cy="34" r="14" fill="#FFFFFF" stroke="#DDD4C6" stroke-width="1"/>
+          <text x="406" y="31" font-size="9" font-weight="700" fill="#B69564" text-anchor="middle">N</text>
+          <path d="M406 34 L406 42" stroke="#B69564" stroke-width="1.3"/>
+        </svg>
+        <span class="map-zoom-badge">🔍 약도 크게 보기</span>
+      </div>
+
+      <!-- 지도 앱 바로가기 -->
+      <div class="map-links">
+        <a class="map-link-btn" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EB%B0%80%EB%A6%AC%ED%86%A0%ED%94%BC%EC%95%84%ED%98%B8%ED%85%94%20%EB%B0%94%EC%9D%B4%EB%A7%88%EB%A6%B0">
+          <span class="dot dot-naver"></span>네이버 지도
+        </a>
+        <a class="map-link-btn" target="_blank" rel="noopener" href="https://map.kakao.com/link/search/%EB%B0%80%EB%A6%AC%ED%86%A0%ED%94%BC%EC%95%84%ED%98%B8%ED%85%94%20%EB%B0%94%EC%9D%B4%EB%A7%88%EB%A6%B0">
+          <span class="dot dot-kakao"></span>카카오맵
+        </a>
+        <a class="map-link-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%EB%B0%80%EB%A6%AC%ED%86%A0%ED%94%BC%EC%95%84%ED%98%B8%ED%85%94+%EB%B0%94%EC%9D%B4%EB%A7%88%EB%A6%B0">
+          <span class="dot dot-google"></span>구글 지도
+        </a>
+      </div>
+
+      <!-- 교통편 안내 탭 -->
+      <div class="tabs">
+        <button type="button" class="tab-btn active" onclick="switchTab(this, 'tab-subway')">지하철</button>
+        <button type="button" class="tab-btn" onclick="switchTab(this, 'tab-shuttle')">셔틀 · 버스</button>
+        <button type="button" class="tab-btn" onclick="switchTab(this, 'tab-car')">자가용 · 주차</button>
+      </div>
+
+      <div id="tab-subway" class="tab-panel active">
+        <strong>8호선 남위례역</strong> 하차<br />
+        · <strong>3번·4번 출구</strong> 이용 시 도보 약 10~15분<br />
+        · <strong>5번 출구</strong> 앞 예식장 셔틀버스 수시 운행
+      </div>
+      <div id="tab-shuttle" class="tab-panel">
+        <strong>셔틀버스</strong>: 8호선 남위례역 5번 출구 앞 수시 운행<br />
+        <strong>시내버스</strong>: 밀리토피아호텔 정류장 하차<br />
+        · 일반버스 31, 50, 200, 331번 등 이용 가능
+      </div>
+      <div id="tab-car" class="tab-panel">
+        <strong>내비게이션 검색</strong>: '밀리토피아호텔 바이마린' 또는 '경기도 성남시 수정구 위례대로 83'<br />
+        · 호텔 내 전용 주차장 이용 가능 (하객 무료 주차 안내데스크 확인)
+      </div>
+    </section>
+
+    <div class="section-divider">✦</div>
+
+    <!-- 5. 마음 전하실 곳 -->
+    <section id="accounts">
+      <div class="section-header">
+        <span class="section-eyebrow">Account</span>
+        <h2 class="section-title">마음 전하실 곳</h2>
+      </div>
+
+      <p class="account-intro">
+        참석이 어려우신 분들을 위해<br />
+        축하의 마음을 전하실 수 있는 계좌를 안내드립니다.<br />
+        너그러운 마음으로 양해 부탁드립니다.
+      </p>
+
+      <div class="account-card open" id="acc-groom">
+        <button type="button" class="account-header" onclick="toggleAccount('acc-groom')">
+          <span>신랑측 계좌번호</span>
+          <span class="chevron">▼</span>
+        </button>
+        <div class="account-body">
+          <div>
+            <div class="account-bank">신한은행</div>
+            <div class="account-number">110-445-111609</div>
+            <div class="account-holder">예금주: 신동훈</div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('110445111609', '신랑 신동훈 계좌번호가 복사되었습니다.')">
+            복사하기
+          </button>
+        </div>
+      </div>
+
+      <div class="account-card open" id="acc-bride">
+        <button type="button" class="account-header" onclick="toggleAccount('acc-bride')">
+          <span>신부측 계좌번호</span>
+          <span class="chevron">▼</span>
+        </button>
+        <div class="account-body">
+          <div>
+            <div class="account-bank">농협</div>
+            <div class="account-number">351-0512-1621-13</div>
+            <div class="account-holder">예금주: 이인경</div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('3510512162113', '신부 이인경 계좌번호가 복사되었습니다.')">
+            복사하기
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider">✦</div>
+
+    <!-- 6. 참석 여부 전달 (이메일 실시간 전송) -->
+    <section id="rsvp">
+      <div class="section-header">
+        <span class="section-eyebrow">R.S.V.P</span>
+        <h2 class="section-title">참석 여부 전달하기</h2>
+      </div>
+
+      <div class="rsvp-card">
+        <p class="rsvp-desc">
+          예식 준비와 식사 안내를 위해<br />
+          참석 여부를 미리 알려주시면 감사하겠습니다.
+        </p>
+
+        <form id="rsvp-form" novalidate>
+          <!-- 신랑측 / 신부측 -->
+          <div class="form-group">
+            <label class="form-label">어느 측 하객이신가요?<span class="required">*</span></label>
+            <div class="seg-group seg-2" data-field="side">
+              <button type="button" class="seg-btn active" data-value="신랑측">신랑측</button>
+              <button type="button" class="seg-btn" data-value="신부측">신부측</button>
+            </div>
+            <input type="hidden" id="rsvp-side" value="신랑측" />
+          </div>
+
+          <!-- 참석 여부 -->
+          <div class="form-group">
+            <label class="form-label">참석 여부<span class="required">*</span></label>
+            <div class="seg-group seg-3" data-field="status">
+              <button type="button" class="seg-btn active" data-value="참석">참석</button>
+              <button type="button" class="seg-btn" data-value="미정">미정</button>
+              <button type="button" class="seg-btn" data-value="불참">불참</button>
+            </div>
+            <input type="hidden" id="rsvp-status" value="참석" />
+          </div>
+
+          <!-- 성함 -->
+          <div class="form-group">
+            <label class="form-label" for="rsvp-name">성함<span class="required">*</span></label>
+            <input type="text" id="rsvp-name" class="input-control" placeholder="성함을 입력해 주세요" required />
+          </div>
+
+          <!-- 참석 인원 (본인 포함) -->
+          <div class="form-group">
+            <label class="form-label" for="rsvp-guests">참석 인원 (본인 포함)</label>
+            <select id="rsvp-guests" class="select-control">
+              <option value="1">1명 (본인)</option>
+              <option value="2">2명</option>
+              <option value="3">3명</option>
+              <option value="4">4명</option>
+              <option value="5">5명 이상</option>
+              <option value="0" hidden>0명 (불참)</option>
+            </select>
+          </div>
+
+          <!-- 식사 여부 -->
+          <div class="form-group">
+            <label class="form-label">식사 여부</label>
+            <div class="seg-group seg-3" data-field="meal">
+              <button type="button" class="seg-btn active" data-value="식사 예정">식사 예정</button>
+              <button type="button" class="seg-btn" data-value="식사 안 함">식사 안 함</button>
+              <button type="button" class="seg-btn" data-value="미정">미정</button>
+            </div>
+            <input type="hidden" id="rsvp-meal" value="식사 예정" />
+          </div>
+
+          <!-- 축하 메시지 -->
+          <div class="form-group">
+            <label class="form-label" for="rsvp-message">축하 메시지 (선택)</label>
+            <textarea id="rsvp-message" class="textarea-control" placeholder="신랑·신부에게 따뜻한 축하 한마디를 남겨주세요."></textarea>
+          </div>
+
+          <button type="submit" id="rsvp-submit-btn" class="submit-btn">참석 여부 전달하기</button>
+          <div id="rsvp-status-msg" class="rsvp-status-msg"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+      <div class="footer-names">신동훈 ♥ 이인경</div>
+      <div class="footer-copy">2027. 08. 21 · MILITOPIA HOTEL BY MARINE</div>
+      <button type="button" class="admin-trigger-btn" onclick="openAdminModal()">관리자 페이지</button>
+    </footer>
+  </div>
+
+  <!-- 약도 확대 모달 -->
+  <div id="map-modal" class="modal-backdrop" onclick="closeBackdrop(event, 'map-modal')">
+    <div class="modal-content">
+      <div class="modal-top">
+        <div class="modal-title">밀리토피아호텔 바이마린 약도</div>
+        <button type="button" class="modal-close" onclick="closeModal('map-modal')">✕</button>
+      </div>
+      <div id="map-modal-body"></div>
+      <div style="margin-top:12px; font-size:12.5px; color:#6B655D; text-align:center;">
+        경기도 성남시 수정구 위례대로 83 (남위례역 5번 출구 셔틀 운행)
+      </div>
+    </div>
+  </div>
+
+  <!-- 관리자 모달 -->
+  <div id="admin-modal" class="modal-backdrop" onclick="closeBackdrop(event, 'admin-modal')">
+    <div class="modal-content">
+      <div class="modal-top">
+        <div class="modal-title">관리자 현황 페이지</div>
+        <button type="button" class="modal-close" onclick="closeModal('admin-modal')">✕</button>
+      </div>
+
+      <!-- 로그인 뷰 -->
+      <div id="admin-login-view">
+        <p style="font-size:13px; color:#6B655D; margin-bottom:12px;">
+          관리자 비밀번호를 입력해 주세요.
+        </p>
+        <input type="password" id="admin-pw" class="input-control" placeholder="비밀번호 4자리" inputmode="numeric" style="margin-bottom:10px;" />
+        <button type="button" class="submit-btn" onclick="verifyAdmin()">확인</button>
+      </div>
+
+      <!-- 대시보드 뷰 -->
+      <div id="admin-dash-view" style="display:none;">
+        <div class="admin-note">
+          <strong>실시간 이메일 알림 연동 중</strong><br />
+          모든 하객의 참석 응답은 <strong>ehdrb1215@naver.com</strong> 메일함으로 실시간 전송됩니다.<br />
+          아래 목록은 현재 사용 중인 기기에서 입력된 백업 기록입니다.
+        </div>
+
+        <div class="admin-stats">
+          <div class="stat-card">
+            <div class="stat-val" id="st-total">0</div>
+            <div class="stat-lbl">응답 건수</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="st-attend">0명</div>
+            <div class="stat-lbl">참석 인원</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="st-meal">0명</div>
+            <div class="stat-lbl">식사 예정</div>
+          </div>
+        </div>
+
+        <div class="admin-actions">
+          <button type="button" class="admin-btn primary" onclick="exportCSV()">엑셀(CSV) 저장</button>
+          <button type="button" class="admin-btn" onclick="clearLocalRecords()">기기 기록 비우기</button>
+        </div>
+
+        <div id="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 -->
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const TARGET_EMAIL = 'ehdrb1215@naver.com';
+    const FORMSUBMIT_URL = 'https://formsubmit.co/ajax/' + TARGET_EMAIL;
+    const STORAGE_KEY = 'dh_ik_wedding_rsvp_v2';
+    const ADMIN_PIN = '0821';
+    const WEDDING_DATE = new Date('2027-08-21T15:00:00+09:00');
+
+    // 1. 실시간 D-Day 카운트다운
+    function updateCountdown() {
+      const now = new Date();
+      const diff = WEDDING_DATE.getTime() - now.getTime();
+      const caption = document.getElementById('dday-caption');
+
+      if (diff <= 0) {
+        document.getElementById('dd-days').textContent = '0';
+        document.getElementById('dd-hours').textContent = '00';
+        document.getElementById('dd-mins').textContent = '00';
+        document.getElementById('dd-secs').textContent = '00';
+        caption.innerHTML = '신동훈 ♥ 이인경의 <strong>결혼식 당일</strong>입니다!';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('dd-days').textContent = days;
+      document.getElementById('dd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('dd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('dd-secs').textContent = String(secs).padStart(2, '0');
+      document.getElementById('dd-text').textContent = days + '일';
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 2. 토스트 & 클립보드 복사 (iOS / 카톡 인앱 호환)
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('복사에 실패했습니다. 길게 눌러 복사해 주세요.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // 3. 교통편 탭 & 계좌 아코디언
+    function switchTab(btn, panelId) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(panelId).classList.add('active');
+    }
+
+    function toggleAccount(id) {
+      document.getElementById(id).classList.toggle('open');
+    }
+
+    // 4. 약도 확대 모달
+    function openMapModal() {
+      const srcSvg = document.getElementById('venue-map-svg');
+      const body = document.getElementById('map-modal-body');
+      body.innerHTML = '';
+      const clone = srcSvg.cloneNode(true);
+      clone.removeAttribute('id');
+      clone.style.borderRadius = '12px';
+      clone.style.border = '1px solid #E8E1D5';
+      body.appendChild(clone);
+      document.getElementById('map-modal').classList.add('show');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+
+    function closeBackdrop(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    // 5. RSVP 세그먼트 버튼 처리
+    document.querySelectorAll('.seg-group').forEach(group => {
+      const field = group.dataset.field;
+      const hiddenInput = document.getElementById('rsvp-' + field);
+
+      group.querySelectorAll('.seg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          group.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          hiddenInput.value = btn.dataset.value;
+
+          if (field === 'status') {
+            handleStatusChange(btn.dataset.value);
+          }
+        });
+      });
+    });
+
+    function handleStatusChange(statusVal) {
+      const guestsEl = document.getElementById('rsvp-guests');
+      const mealGroup = document.querySelector('.seg-group[data-field="meal"]');
+      const mealInput = document.getElementById('rsvp-meal');
+
+      if (statusVal === '불참') {
+        guestsEl.value = '0';
+        guestsEl.disabled = true;
+        mealGroup.querySelectorAll('.seg-btn').forEach(b => {
+          b.classList.toggle('active', b.dataset.value === '식사 안 함');
+        });
+        mealInput.value = '식사 안 함';
+      } else {
+        guestsEl.disabled = false;
+        if (guestsEl.value === '0') guestsEl.value = '1';
+      }
+    }
+
+    // 6. 로컬 백업 저장/불러오기
+    function loadLocalRecords() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveLocalRecord(rec) {
+      const list = loadLocalRecords();
+      list.unshift(rec);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    }
+
+    // 7. RSVP 이메일 실시간 전송 (FormSubmit AJAX)
+    document.getElementById('rsvp-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const side = document.getElementById('rsvp-side').value;
+      const status = document.getElementById('rsvp-status').value;
+      const name = document.getElementById('rsvp-name').value.trim();
+      const guests = status === '불참' ? 0 : Number(document.getElementById('rsvp-guests').value || 1);
+      const meal = document.getElementById('rsvp-meal').value;
+      const message = document.getElementById('rsvp-message').value.trim();
+
+      const msgBox = document.getElementById('rsvp-status-msg');
+      const submitBtn = document.getElementById('rsvp-submit-btn');
+
+      if (!name) {
+        msgBox.className = 'rsvp-status-msg error';
+        msgBox.textContent = '성함을 입력해 주세요.';
+        document.getElementById('rsvp-name').focus();
+        return;
+      }
+
+      const nowStr = new Date().toLocaleString('ko-KR', {
+        year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit'
+      });
+
+      const record = {
+        id: String(Date.now()),
+        side, status, name, guests, meal,
+        message: message || '-',
+        createdAt: nowStr
+      };
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = '전달하는 중...';
+      msgBox.className = 'rsvp-status-msg';
+
+      // 로컬 백업 저장
+      saveLocalRecord(record);
+
+      // file:// 로 직접 연 경우 안내
+      if (window.location.protocol === 'file:') {
+        submitBtn.disabled = false;
+        submitBtn.textContent = '참석 여부 전달하기';
+        msgBox.className = 'rsvp-status-msg error';
+        msgBox.innerHTML = '이메일 실시간 전송은 <strong>GitHub 청첩장 주소(https://...)</strong>에서 접속했을 때 작동합니다.';
+        return;
+      }
+
+      try {
+        const res = await fetch(FORMSUBMIT_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: `[청첩장 참석여부] ${name}님 (${side} / ${status})`,
+            _template: 'table',
+            _captcha: 'false',
+            구분: side,
+            참석여부: status,
+            성함: name,
+            참석인원: status === '불참' ? '0명' : guests + '명',
+            식사여부: meal,
+            축하메시지: message || '(없음)',
+            응답일시: nowStr
+          })
+        });
+
+        const data = await res.json().catch(() => ({}));
+
+        if (res.ok && (data.success === 'true' || data.success === true)) {
+          msgBox.className = 'rsvp-status-msg success';
+          msgBox.innerHTML = `<strong>${escapeHtml(name)}님, 소중한 응답 감사합니다!</strong><br />신랑·신부에게 참석 여부가 정상적으로 전달되었습니다.`;
+          resetForm();
+        } else if (data.message && data.message.toLowerCase().includes('activation')) {
+          msgBox.className = 'rsvp-status-msg success';
+          msgBox.innerHTML = '<strong>최초 1회 이메일 인증 메일이 발송되었습니다!</strong><br />ehdrb1215@naver.com 메일함에서 <strong>Activate Form</strong> 버튼을 한 번만 눌러주시면 이후 모든 하객 응답이 실시간으로 도착합니다.';
+          resetForm();
+        } else {
+          throw new Error(data.message || '전송 실패');
+        }
+      } catch (err) {
+        msgBox.className = 'rsvp-status-msg error';
+        msgBox.innerHTML = '네트워크 상태로 인해 전송이 지연되었습니다.<br />잠시 후 다시 시도해 주세요.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = '참석 여부 전달하기';
+      }
+    });
+
+    function resetForm() {
+      document.getElementById('rsvp-name').value = '';
+      document.getElementById('rsvp-message').value = '';
+      document.getElementById('rsvp-guests').disabled = false;
+      document.getElementById('rsvp-guests').value = '1';
+      setSeg('side', '신랑측');
+      setSeg('status', '참석');
+      setSeg('meal', '식사 예정');
+    }
+
+    function setSeg(field, value) {
+      document.getElementById('rsvp-' + field).value = value;
+      document.querySelectorAll(`.seg-group[data-field="${field}"] .seg-btn`).forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.value === value);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    // 8. 관리자 페이지 (로컬 백업 확인 & CSV 내보내기)
+    function openAdminModal() {
+      document.getElementById('admin-pw').value = '';
+      document.getElementById('admin-login-view').style.display = 'block';
+      document.getElementById('admin-dash-view').style.display = 'none';
+      document.getElementById('admin-modal').classList.add('show');
+    }
+
+    function verifyAdmin() {
+      const pw = document.getElementById('admin-pw').value.trim();
+      if (pw !== ADMIN_PIN) {
+        showToast('비밀번호가 일치하지 않습니다.');
+        return;
+      }
+      document.getElementById('admin-login-view').style.display = 'none';
+      document.getElementById('admin-dash-view').style.display = 'block';
+      renderAdminList();
+    }
+
+    document.getElementById('admin-pw').addEventListener('keydown', e => {
+      if (e.key === 'Enter') verifyAdmin();
+    });
+
+    function renderAdminList() {
+      const list = loadLocalRecords();
+      const total = list.length;
+      const attendPeople = list.filter(r => r.status === '참석').reduce((acc, r) => acc + (Number(r.guests) || 0), 0);
+      const mealPeople = list.filter(r => r.status === '참석' && r.meal === '식사 예정').reduce((acc, r) => acc + (Number(r.guests) || 0), 0);
+
+      document.getElementById('st-total').textContent = total + '건';
+      document.getElementById('st-attend').textContent = attendPeople + '명';
+      document.getElementById('st-meal').textContent = mealPeople + '명';
+
+      const wrap = document.getElementById('admin-list');
+      if (list.length === 0) {
+        wrap.innerHTML = '<div style="text-align:center; padding:26px 0; font-size:13px; color:#999186;">이 기기에서 입력된 기록이 아직 없습니다.<br />다른 하객 응답은 네이버 메일함에서 확인해 주세요.</div>';
+        return;
+      }
+
+      wrap.innerHTML = list.map(r => {
+        const badgeClass = r.status === '참석' ? 'badge-yes' : (r.status === '미정' ? 'badge-maybe' : 'badge-no');
+        return `
+          <div class="rsvp-item">
+            <div class="rsvp-item-head">
+              <div>
+                <span class="badge badge-side">${escapeHtml(r.side)}</span>
+                <span class="badge ${badgeClass}">${escapeHtml(r.status)}</span>
+                <strong>${escapeHtml(r.name)}</strong>
+              </div>
+              <button type="button" class="del-btn" onclick="deleteRecord('${r.id}')">삭제</button>
+            </div>
+            <div style="font-size:12.5px; color:#6B655D;">
+              인원: ${r.guests}명 · 식사: ${escapeHtml(r.meal)}<br />
+              메시지: ${escapeHtml(r.message)}
+            </div>
+            <div style="font-size:11px; color:#999186; margin-top:4px;">${escapeHtml(r.createdAt)}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function deleteRecord(id) {
+      const next = loadLocalRecords().filter(r => r.id !== id);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      renderAdminList();
+    }
+
+    function clearLocalRecords() {
+      if (!confirm('이 기기에 저장된 백업 기록을 모두 삭제할까요? (이메일로 받은 내역은 유지됩니다)')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      renderAdminList();
+    }
+
+    function exportCSV() {
+      const list = loadLocalRecords();
+      if (list.length === 0) {
+        showToast('저장할 기록이 없습니다.');
+        return;
+      }
+      const headers = ['구분', '참석여부', '성함', '인원', '식사여부', '축하메시지', '응답일시'];
+      const rows = list.map(r => [r.side, r.status, r.name, r.guests, r.meal, r.message, r.createdAt]
+        .map(v => '"' + String(v).replace(/"/g, '""') + '"').join(','));
+      const csv = '\uFEFF' + headers.join(',') + '\n' + rows.join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '신동훈_이인경_참석여부.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
